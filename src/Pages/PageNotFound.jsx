@@ -8,7 +8,7 @@ const PageNotFound = () => {
       <div className="text-center p-4">
 
         {/* 404 Number */}
-        <h1 className="display-1 fw-bold text-danger">404</h1>
+        <h1 className="display-1 fw-bold text-danger"404></h1>
 
         {/* Title */}
         <h2 className="mb-3">Oops! Page Not Found</h2>
